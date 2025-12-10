@@ -1,0 +1,169 @@
+body {
+  margin: 0;
+  font-family: headline; /* Adapted to match original font family */
+  background-image: linear-gradient(to top, rgb(0, 0, 0)20%, rgba(5, 5, 5)80%); /* Adapted to dark gradient background */
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Added for consistency */
+  color: rgb(230, 238, 240); /* Changed text color */
+}
+
+nav {
+  position: relative; /* for positioning the login button */
+  background-color: rgba(5, 5, 5, 0.9); /* Changed to dark background */
+  padding: 12px 0;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(71, 205, 238, 0.5); /* Adapted shadow to match theme */
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  font-weight: 700;
+  color: rgb(230, 238, 240); /* Changed to original text color */
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.3s ease; /* Added transform for consistency */
+  display: inline-block;
+}
+
+nav ul li a:hover,
+nav ul li a:focus {
+  background-image: linear-gradient(to right, rgb(71, 205, 238), rgb(185, 157, 245)); /* Added gradient on hover */
+  color: rgb(5, 5, 5); /* Changed text to dark */
+  cursor: pointer;
+  outline: none;
+  transform: scale(1.05); /* Added scale on hover */
+}
+
+/* Login button wrapper */
+.login-button {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.login-button button {
+  font-weight: 700;
+  color: rgb(71, 205, 238); /* Changed to theme color */
+  background-color: transparent;
+  border: 2px solid rgb(71, 205, 238); /* Changed border to theme color */
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.3s ease; /* Added transform */
+  display: inline-block;
+  font-family: headline; /* Adapted font */
+}
+
+.login-button button:hover,
+.login-button button:focus {
+  background-image: linear-gradient(to right, rgb(71, 205, 238), rgb(185, 157, 245)); /* Changed to gradient */
+  color: rgb(5, 5, 5); /* Changed text to dark */
+  border-color: rgb(71, 205, 238);
+  cursor: pointer;
+  outline: none;
+  transform: scale(1.05); /* Added scale on hover */
+}
+
+.footer {
+  background: rgba(5, 5, 5, 0.9); /* Changed to dark background */
+  padding: 2rem;
+  margin-top: 2rem;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(71, 205, 238, 0.5); /* Added shadow for consistency */
+}
+
+.footer-link h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: rgb(230, 238, 240); /* Changed to original text color */
+  background-image: linear-gradient(to right, rgb(71, 205, 238), rgb(185, 157, 245)); /* Added gradient for emphasis */
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.footer-link a {
+  margin: 0 1rem;
+  color: rgb(71, 205, 238); /* Changed to theme color */
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease; /* Added transform */
+}
+
+.footer-link a:hover {
+  color: rgb(185, 157, 245); /* Changed hover color */
+  transform: scale(1.05); /* Added scale on hover */
+}
+
+.contact form {
+  background: rgba(5, 5, 5, 0.9); /* Changed to dark background */
+  padding: 1.5rem 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 16px rgba(71, 205, 238, 0.5); /* Adapted shadow */
+  max-width: 800px;
+  margin: 0.5rem auto; /* small gap and centered */
+  text-align: center;
+}
+
+.contact h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0rem;
+  color: rgb(230, 238, 240); /* Changed to original text color */
+  background-image: linear-gradient(to right, rgb(71, 205, 238), rgb(185, 157, 245)); /* Added gradient for emphasis */
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+}
+
+.contact input,
+.contact textarea,
+.contact button {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.5rem 0;
+  border: 1px solid rgba(71, 205, 238, 0.5); /* Changed border to theme color */
+  border-radius: 10px;
+  font-family: body; /* Adapted font */
+  background-color: rgba(61, 61, 61, 0.1); /* Added dark background */
+  color: rgb(230, 238, 240); /* Changed text color */
+  transition: border-color 0.3s ease, background-color 0.3s ease; /* Added transitions */
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  border-color: rgb(185, 157, 245); /* Changed focus color */
+  background-color: rgba(71, 205, 238, 0.1); /* Added subtle background on focus */
+  outline: none;
+}
+
+.contact button {
+  background-image: linear-gradient(to right, rgb(71, 205, 238), rgb(185, 157, 245)); /* Changed to gradient */
+  color: rgb(5, 5, 5); /* Changed text to dark */
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease; /* Added transform */
+}
+
+.contact button:hover {
+  transform: scale(1.05); /* Added scale on hover */
+}

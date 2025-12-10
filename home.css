@@ -1,0 +1,235 @@
+.home-section {
+    background-image: linear-gradient(to top, rgb(0, 0, 0)20%, rgba(5, 5, 5)80%); /* Adapted to match original dark gradient background */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Added for consistency with original body */
+    padding: 40px 20px;
+    text-align: center;
+    font-family: headline; /* Adapted to match original font family */
+    color: rgb(230, 238, 240); /* Changed to original text color */
+    margin: 0; /* Added to match original body margin */
+}
+
+.home-container {
+    max-width: 400px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.photo-wrapper {
+    position: relative;
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 20px;
+    cursor: default;
+    border-radius: 50%; /* Kept for circular shape, but can be removed if not desired */
+    overflow: hidden;
+    outline: none;
+    box-shadow: 0 4px 16px rgba(71, 205, 238, 0.5); /* Added shadow for consistency */
+    transition: box-shadow 0.3s ease; /* Added transition */
+}
+
+.photo-wrapper.editable:hover .photo-overlay,
+.photo-wrapper.editable:focus .photo-overlay {
+    opacity: 1;
+    visibility: visible;
+    cursor: pointer;
+}
+
+.photo-wrapper.editable {
+    cursor: pointer;
+}
+
+.photo-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(71, 205, 238, 0.75); /* Changed to theme color */
+    color: rgb(5, 5, 5); /* Changed text to dark for contrast */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1rem;
+    border-radius: 50%;
+    opacity: 0;
+    visibility: hidden;
+    user-select: none;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.edit-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.profile-name {
+    color: rgb(230, 238, 240); /* Changed to original text color */
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin: 0;
+    background-image: linear-gradient(to right, rgb(71, 205, 238), rgb(185, 157, 245)); /* Added gradient for emphasis */
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.edit-btn {
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: rgb(71, 205, 238); /* Changed to theme color */
+    transition: color 0.3s ease;
+}
+
+.edit-btn:hover,
+.edit-btn:focus {
+    color: rgb(185, 157, 245); /* Changed hover color */
+    outline: none;
+}
+
+.profile-description {
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0 auto;
+    max-width: 360px;
+    color: rgb(179, 179, 179); /* Changed to secondary text color */
+}
+
+[contenteditable="true"] {
+    border-bottom: 1.5px solid rgb(71, 205, 238); /* Changed border to theme color */
+    outline: none;
+    cursor: text;
+    padding: 2px 4px;
+    border-radius: 3px;
+    background-color: rgba(71, 205, 238, 0.1); /* Added subtle background */
+    color: rgb(230, 238, 240); /* Changed text color */
+    font-family: body; /* Adapted font */
+}
+
+.action-buttons {
+    margin-top: 20px;
+}
+
+.action-buttons.hidden {
+    display: none;
+}
+
+.submit-btn,
+.cancel-btn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 0 8px;
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Added transform for consistency */
+    font-family: headline; /* Adapted font */
+}
+
+.submit-btn {
+    background-image: linear-gradient(to right, rgb(71, 205, 238), rgb(185, 157, 245)); /* Changed to gradient */
+    color: rgb(5, 5, 5); /* Changed text to dark */
+}
+
+.submit-btn:hover,
+.submit-btn:focus {
+    background-color: rgb(71, 205, 238); /* Simplified hover for gradient */
+    transform: scale(1.05); /* Added scale on hover */
+    outline: none;
+}
+
+.cancel-btn {
+    background-color: rgba(179, 179, 179, 0.5); /* Changed to subtle gray */
+    color: rgb(230, 238, 240); /* Changed text color */
+}
+
+.cancel-btn:hover,
+.cancel-btn:focus {
+    background-color: rgba(179, 179, 179, 0.7); /* Darkened on hover */
+    outline: none;
+}
+
+.toggle-label {
+    user-select: none;
+    font-weight: 600;
+    color: rgb(71, 205, 238); /* Changed to theme color */
+    font-family: headline; /* Adapted font */
+}
+
+.toggle-label input[type="checkbox"] {
+    cursor: pointer;
+    vertical-align: middle;
+    margin-right: 6px;
+    width: 18px;
+    height: 18px;
+}
+
+/* The switch - the box around the slider */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 28px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* The slider - background track */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(179, 179, 179, 0.5); /* Changed to theme gray */
+    border-radius: 34px;
+    transition: background-color 0.4s;
+}
+
+/* The circle inside the slider */
+.slider::before {
+    position: absolute;
+    content: "";
+    height: 22px;
+    width: 22px;
+    left: 3px;
+    bottom: 3px;
+    background-color: rgb(230, 238, 240); /* Changed to light color */
+    border-radius: 50%;
+    transition: transform 0.4s;
+}
+
+/* When checked, change background and move circle */
+.switch input:checked+.slider {
+    background-image: linear-gradient(to right, rgb(71, 205, 238), rgb(185, 157, 245)); /* Changed to gradient */
+}
+
+.switch input:not(:checked)+.slider {
+    background-color: rgba(179, 179, 179, 0.5); /* Consistent gray */
+}
+
+/* The toggle knob remains light, no change needed */

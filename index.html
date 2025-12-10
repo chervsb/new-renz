@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>chervie ganda</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="login.css" />
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="about.css" />
+</head>
+
+<body>
+
+    <nav>
+        <ul id="navbar">
+            <!-- dynamic nav buttons here -->
+        </ul>
+        <div class="login-button">
+            <button id="loginBtn" aria-label="Open login form">Login</button>
+        </div>
+    </nav>
+
+
+
+    <section id="home" class="home-section" style="position: relative;">
+        <!-- Container for edit button and toggle at top right -->
+        <div style="position: absolute; top: 10px; right: 10px; display: flex; align-items: center; gap: 10px;">
+            <!-- Toggle Switch Container (hidden by default) -->
+            <div id="toggleContainer" style="display: none;">
+                <label class="switch">
+                    <input type="checkbox" id="toggleButtonActive" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <!-- Edit Button -->
+            <button id="homeEditBtn" aria-label="Edit home details" title="Edit" class="edit-btn"
+                style="background: transparent; border: none; cursor: pointer;">
+                <!-- Pencil SVG icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#ff1e8c" viewBox="0 0 24 24">
+                    <path
+                        d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1.003 1.003 0 0 0 0-1.42l-2.34-2.34a1.003 1.003 0 0 0-1.42 0l-1.83 1.83 3.75 3.75 1.84-1.82z" />
+                </svg>
+            </button>
+        </div>
+
+        <div class="home-container">
+            <!-- Profile photo + overlay -->
+            <div class="photo-wrapper" tabindex="0" aria-label="Update Profile Picture">
+                <img id="profilePhoto" src="" alt="Profile photo" class="profile-photo" />
+                <div class="photo-overlay">Update Profile</div>
+                <input type="file" id="photoInput" accept="image/*" hidden />
+            </div>
+
+            <!-- Profile name & description -->
+            <div class="edit-header">
+                <h1 id="profileName" class="profile-name" tabindex="0"></h1>
+            </div>
+
+            <p id="profileDescription" class="profile-description" tabindex="0"></p>
+
+            <div id="homeActionButtons" class="action-buttons hidden">
+                <button id="homeSaveBtn" class="submit-btn">Save</button>
+                <button id="homeCancelBtn" class="cancel-btn">Cancel</button>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="about" class="about-section" style="position: relative;">
+        <!-- Container for edit button and toggle at top right -->
+        <div style="position: absolute; top: 10px; right: 10px; display: flex; align-items: center; gap: 10px;">
+            <!-- Toggle Switch Container (hidden by default) -->
+            <div id="aboutToggleContainer" style="display: none;">
+                <label class="switch">
+                    <input type="checkbox" id="aboutToggleButtonActive" />
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <!-- Edit Button -->
+            <button id="aboutEditBtn" class="edit-btn" aria-label="Edit About Section" title="Edit About Section"
+                style="background: transparent; border: none; cursor: pointer;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#ff1e8c" viewBox="0 0 24 24">
+                    <path
+                        d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1.003 1.003 0 0 0 0-1.42l-2.34-2.34a1.003 1.003 0 0 0-1.42 0l-1.83 1.83 3.75 3.75 1.84-1.82z" />
+                </svg>
+            </button>
+        </div>
+
+        <p class="about-description">Below are some of the schools I attended, with details appearing when hovering over
+            each image.</p>
+        <div id="schoolsContainer" class="schools-container"></div>
+
+        <div id="aboutActionButtons" class="action-buttons hidden" style="text-align:center; margin-top: 20px;">
+            <button id="aboutSaveBtn" class="submit-btn">Save</button>
+            <button id="aboutCancelBtn" class="cancel-btn">Cancel</button>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div id="loginOverlay" class="login-overlay hidden">
+        <div class="login-container" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+            <button id="closeLogin" class="close-btn" aria-label="Close login form">&times;</button>
+            <h2 id="loginTitle">Login</h2>
+            <form id="loginForm">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="••••••••" required />
+                <button type="submit" class="submit-btn">Log In</button>
+            </form>
+        </div>
+    </div>
+
+    <section class="contact">
+        <h1>Contact</h1>
+        <form>
+            <p>
+                <input type="text" name="name" placeholder="Your name" required>
+            </p>
+            <p>
+                <input type="email" name="email" placeholder="Your email" required>
+            </p>
+            <p>
+                <input type="text" name="subject" placeholder="Subject">
+            </p>
+            <p>
+                <textarea name="message" rows="5" placeholder="Message..."></textarea>
+            </p>
+            <p>
+                <button type="submit">Send Message</button>
+            </p>
+        </form>
+    </section>
+
+
+    <section class="footer" id="contact">
+        <div class="footer-link">
+            <h1>Where to Find me</h1>
+
+            <a href="https://github.com/chervsb" target="_blank">github</a>
+            <a href="https://www.linkedin.com/in/chervie-bucao-123456789/" target="_blank">linkedin</a>
+            <a href="https://mail.google.com/mail/u/0/?fs=1&to=chervie.bucao@email.lcup.edu.ph&su=Portfolio+Inquiry&body=Hello+Chervie,&tf=cm"
+                target="_blank">Email</a>
+
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+    <script src="login.js"></script>
+    <script src="home.js" defer></script>
+    <script src="home-edit.js" defer></script>
+    <script src="about.js" defer></script>
+    <script src="about-edit.js" defer></script>
+</body>
+
+</html>
